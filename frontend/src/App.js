@@ -417,7 +417,7 @@ function App() {
                 </div>
               </div>
               <div className="aspect-video bg-gray-800 rounded overflow-hidden">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3721.5!2d79.0461!3d21.0958!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bd4bf85a7f3f3f7%3A0x8e7a8e7a8e7a8e7a!2sSilver%20Stone%20Park%20Resort!5e0!3m2!1sen!2sin!4v1706000000000!5m2!1sen!2sin" width="100%" height="100%" style={{ border: 0 }} allowFullScreen="" loading="lazy" title="Silver Stone Park Resort Location" />
+                <iframe src="https://www.google.com/maps?q=Silver+Stone+Park+Resort+Nagpur&output=embed" width="100%" height="100%" style={{ border: 0 }} allowFullScreen="" loading="lazy" title="Silver Stone Park Resort Location" />
               </div>
             </AnimatedSection>
           </div>
