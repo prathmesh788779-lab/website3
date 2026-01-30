@@ -256,7 +256,7 @@ function App() {
           </motion.div>
           <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.8, delay: 0.6 }} className="absolute bottom-10 left-1/2 -translate-x-1/2 flex items-center gap-2 text-white/70 text-sm">
             <MapPin size={16} className="text-gold" />
-            <span>NH-44, Khapri, Nagpur</span>
+            <span>NH-44, Nagpur, Maharashtra</span>
           </motion.div>
         </div>
       </section>
@@ -410,14 +410,14 @@ function App() {
               <div className="mb-8">
                 <h3 className="text-xl font-playfair mb-4">Contact Information</h3>
                 <div className="space-y-4">
-                  <div className="flex items-center gap-4"><MapPin className="text-gold" size={20} /><span>NH-44, Khapri, Nagpur, Maharashtra 441108</span></div>
+                  <div className="flex items-center gap-4"><MapPin className="text-gold" size={20} /><span>NH-44, Madurai To Tirunelveli Highway, Nagpur, Maharashtra 441108</span></div>
                   <div className="flex items-center gap-4"><Phone className="text-gold" size={20} /><a href={`tel:+91${CONTACT_PHONE}`} className="hover:text-gold transition-colors">+91 {CONTACT_PHONE}</a></div>
                   <div className="flex items-center gap-4"><MessageCircle className="text-gold" size={20} /><a href={`https://wa.me/${WHATSAPP_NUMBER}`} target="_blank" rel="noopener noreferrer" className="hover:text-green-400 transition-colors">WhatsApp Enquiry</a></div>
                   <div className="flex items-center gap-4"><Mail className="text-gold" size={20} /><a href="mailto:info@silverstonepark.com" className="hover:text-gold transition-colors">info@silverstonepark.com</a></div>
                 </div>
               </div>
               <div className="aspect-video bg-gray-800 rounded overflow-hidden">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3722.3984929427424!2d79.04611837503694!3d21.095827980553744!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bd4c0f7e6e7f3f7%3A0x1234567890abcdef!2sNH-44%2C%20Khapri%2C%20Nagpur%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1234567890123" width="100%" height="100%" style={{ border: 0 }} allowFullScreen="" loading="lazy" title="Location" />
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3721.5!2d79.0461!3d21.0958!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bd4bf85a7f3f3f7%3A0x8e7a8e7a8e7a8e7a!2sSilver%20Stone%20Park%20Resort!5e0!3m2!1sen!2sin!4v1706000000000!5m2!1sen!2sin" width="100%" height="100%" style={{ border: 0 }} allowFullScreen="" loading="lazy" title="Silver Stone Park Resort Location" />
               </div>
             </AnimatedSection>
           </div>
